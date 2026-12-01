@@ -3,7 +3,7 @@
 Laboratory Examination project implementing a Login and Registration UI designed in Figma and developed with PHP, HTML, CSS, and JavaScript.
 
 ## Figma Design Link
-- [View Public Figma Design](https://www.figma.com/make/gVx0NM0ybPyDm0yiRmgXJ8/Student-Portal?t=8Qu2lykek6WibAQJ-1)
+- [View Public Figma Design]([https://www.figma.com/make/gVx0NM0ybPyDm0yiRmgXJ8/Student-Portal?t=8Qu2lykek6WibAQJ-1](https://www.figma.com/make/gVx0NM0ybPyDm0yiRmgXJ8/Student-Portal?t=8Qu2lykek6WibAQJ-20&fullscreen=1))
 
 ## Features
 - **UI/UX Design:** StudentPortal interface matching the Figma prototype.
